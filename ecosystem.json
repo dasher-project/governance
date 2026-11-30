@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T17:41:22Z",
+  "updated": "2026-11-30T18:44:28Z",
   "engine": {
     "latest": "v0.2.30",
     "capi_version": 3
@@ -7,15 +7,15 @@
   "frontends": {
     "dasher-android": {
       "latest": "v6.0.1",
-      "engine_pin": "git-ce580d2571",
-      "behind": 10,
-      "shared_resources_pin": "git-952a035590",
-      "shared_resources_behind": 4
+      "engine_pin": "git-ec9aa2dbbb",
+      "behind": 0,
+      "shared_resources_pin": "git-b57bc66f2b",
+      "shared_resources_behind": 0
     },
     "dasher-gtk": {
-      "latest": "v6.0.2",
-      "engine_pin": "git-ce580d2571",
-      "behind": 10,
+      "latest": "v6.0.3",
+      "engine_pin": "git-ec9aa2dbbb",
+      "behind": 0,
       "shared_resources_pin": "git-b57bc66f2b",
       "shared_resources_behind": 0
     },

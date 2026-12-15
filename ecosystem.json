@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:48:14Z",
+  "updated": "2026-12-15T00:59:17Z",
   "engine": {
     "latest": "v0.2.30",
     "capi_version": 3
@@ -13,7 +13,7 @@
       "shared_resources_behind": 0
     },
     "dasher-gtk": {
-      "latest": "v6.0.3",
+      "latest": "v6.0.4",
       "engine_pin": "git-ec9aa2dbbb",
       "behind": 0,
       "shared_resources_pin": "git-b57bc66f2b",

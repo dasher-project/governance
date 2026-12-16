@@ -160,3 +160,7 @@ This governance document was created using the following resources.
   - [Meritocratic Governance Model](http://oss-watch.ac.uk/resources/meritocraticgovernancemodel)
   - [Benevolent Dictator Governance Model](http://oss-watch.ac.uk/resources/benevolentdictatorgovernancemodel)
 - [Healthy Open Source](https://medium.com/the-node-js-collection/healthy-open-source-967fa8be7951)
+
+# Use of AI
+
+The project's statement on how it uses generative AI tools is in [AI-DISCLOSURE.md](./AI-DISCLOSURE.md).

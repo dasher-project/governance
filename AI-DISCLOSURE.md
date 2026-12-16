@@ -26,4 +26,15 @@ The project is funded by NLnet (grant 2026-04-069). NLnet has a [policy on the u
 
 ## Earlier work
 
-Generative AI tools were used on parts of the codebase and project materials before grant-funded work under this revision began, including in the November 2026 releases. Those earlier changes are not marked individually.
+Dasher v6 builds on a codebase that already contains some AI-assisted code and documentation from before this disclosure policy was adopted (16 December 2026):
+
+| Part of the project | Use of generative AI tools |
+| --- | --- |
+| **Engine core** (`DasherCore/src/DasherCore`): prediction, language models, alphabets and settings (originating at the University of Cambridge in 2002). | **Minimal.** Mostly pre-2022 C++; 2026 changes were primarily reformatting and compiler-warning fixes. |
+| **C API** (`dasher.h` and `CAPI*.cpp`): the interface between the engine and frontends, written in 2026. | **Substantial assistance**, designed, reviewed and tested by the project lead. |
+| **The five apps** and their build/release tooling, updated in 2026 for Dasher v6. | **Partial assistance**, directed and verified by contributors. |
+| **Governance repository**: plans, RFCs, roadmaps and this page. | **Partial assistance**, reviewed and edited by the project lead. |
+
+Other repositories (such as the website) have not been audited retroactively.
+
+**Marking cut-off:** AI-assisted changes made before this policy was put in place—including the November 2026 v6.0.x releases—are not marked individually in git history. From 16 December 2026 onward, commits and documents produced with generative AI assistance are marked.
